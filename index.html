@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>★☆★ iPhone5s 超絶スゴイ紹介ページ ★☆★</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+    :root {
+      --neon-pink: #ff00ff;
+      --neon-cyan: #00ffff;
+      --neon-yellow: #ffff00;
+      --neon-green: #00ff00;
+      --neon-orange: #ff6600;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: #000033;
+      background-image:
+        radial-gradient(ellipse at 20% 50%, #1a0033 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 20%, #003300 0%, transparent 50%),
+        radial-gradient(ellipse at 50% 80%, #330000 0%, transparent 50%);
+      color: #ffffff;
+      font-family: 'MS Gothic', 'ＭＳ ゴシック', monospace;
+      overflow-x: hidden;
+    }
+
+    /* ===== STARFIELD ===== */
+    #starfield {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 20px 10px 10px;
+      border-bottom: 4px solid var(--neon-pink);
+      box-shadow: 0 0 30px var(--neon-pink), 0 0 60px var(--neon-pink);
+      background: linear-gradient(180deg, #110022 0%, #000033 100%);
+    }
+
+    .rainbow-title {
+      font-family: 'Press Start 2P', monospace;
+      font-size: clamp(14px, 3vw, 28px);
+      line-height: 1.8;
+      animation: rainbowText 1s linear infinite;
+      text-shadow: 3px 3px 0 #000, 0 0 20px currentColor;
+      letter-spacing: 2px;
+    }
+
+    @keyframes rainbowText {
+      0%   { color: #ff0000; }
+      14%  { color: #ff7700; }
+      28%  { color: #ffff00; }
+      42%  { color: #00ff00; }
+      57%  { color: #00ffff; }
+      71%  { color: #0077ff; }
+      85%  { color: #ff00ff; }
+      100% { color: #ff0000; }
+    }
+
+    .subtitle {
+      font-size: clamp(10px, 1.5vw, 14px);
+      color: var(--neon-cyan);
+      animation: blink 0.5s step-end infinite;
+      margin-top: 8px;
+      text-shadow: 0 0 10px var(--neon-cyan);
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .visitor-counter {
+      display: inline-block;
+      background: #000;
+      border: 2px solid var(--neon-green);
+      color: var(--neon-green);
+      font-family: 'Press Start 2P', monospace;
+      font-size: 10px;
+      padding: 5px 12px;
+      margin-top: 10px;
+      box-shadow: 0 0 10px var(--neon-green);
+    }
+
+    /* ===== MARQUEE ===== */
+    .marquee-wrapper {
+      position: relative;
+      z-index: 10;
+      background: #000;
+      border-top: 2px solid var(--neon-yellow);
+      border-bottom: 2px solid var(--neon-yellow);
+      padding: 6px 0;
+      overflow: hidden;
+    }
+
+    .marquee-inner {
+      display: inline-block;
+      white-space: nowrap;
+      animation: marqueeScroll 15s linear infinite;
+      font-size: 14px;
+      color: var(--neon-yellow);
+      text-shadow: 0 0 8px var(--neon-yellow);
+    }
+
+    @keyframes marqueeScroll {
+      from { transform: translateX(100vw); }
+      to   { transform: translateX(-100%); }
+    }
+
+    /* ===== MAIN LAYOUT ===== */
+    main {
+      position: relative;
+      z-index: 10;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px 15px;
+    }
+
+    /* ===== SECTION BOXES ===== */
+    .section-box {
+      border: 3px solid;
+      margin: 25px 0;
+      padding: 20px;
+      position: relative;
+      background: rgba(0, 0, 20, 0.85);
+      animation: borderGlow 2s ease-in-out infinite alternate;
+    }
+
+    .section-box.pink  { border-color: var(--neon-pink);  animation-name: glowPink;  }
+    .section-box.cyan  { border-color: var(--neon-cyan);  animation-name: glowCyan;  }
+    .section-box.green { border-color: var(--neon-green); animation-name: glowGreen; }
+    .section-box.yellow{ border-color: var(--neon-yellow);animation-name: glowYellow;}
+    .section-box.orange{ border-color: var(--neon-orange);animation-name: glowOrange;}
+
+    @keyframes glowPink   { from { box-shadow: 0 0 10px var(--neon-pink),  inset 0 0 10px rgba(255,0,255,0.1);  } to { box-shadow: 0 0 30px var(--neon-pink),  inset 0 0 20px rgba(255,0,255,0.2);  } }
+    @keyframes glowCyan   { from { box-shadow: 0 0 10px var(--neon-cyan),  inset 0 0 10px rgba(0,255,255,0.1);  } to { box-shadow: 0 0 30px var(--neon-cyan),  inset 0 0 20px rgba(0,255,255,0.2);  } }
+    @keyframes glowGreen  { from { box-shadow: 0 0 10px var(--neon-green), inset 0 0 10px rgba(0,255,0,0.1);    } to { box-shadow: 0 0 30px var(--neon-green), inset 0 0 20px rgba(0,255,0,0.2);    } }
+    @keyframes glowYellow { from { box-shadow: 0 0 10px var(--neon-yellow),inset 0 0 10px rgba(255,255,0,0.1); } to { box-shadow: 0 0 30px var(--neon-yellow),inset 0 0 20px rgba(255,255,0,0.2); } }
+    @keyframes glowOrange { from { box-shadow: 0 0 10px var(--neon-orange),inset 0 0 10px rgba(255,102,0,0.1); } to { box-shadow: 0 0 30px var(--neon-orange),inset 0 0 20px rgba(255,102,0,0.2); } }
+
+    .section-title {
+      font-family: 'Press Start 2P', monospace;
+      font-size: clamp(10px, 2vw, 16px);
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .section-box.pink  .section-title { color: var(--neon-pink);   text-shadow: 0 0 10px var(--neon-pink);   }
+    .section-box.cyan  .section-title { color: var(--neon-cyan);   text-shadow: 0 0 10px var(--neon-cyan);   }
+    .section-box.green .section-title { color: var(--neon-green);  text-shadow: 0 0 10px var(--neon-green);  }
+    .section-box.yellow .section-title{ color: var(--neon-yellow); text-shadow: 0 0 10px var(--neon-yellow); }
+    .section-box.orange .section-title{ color: var(--neon-orange); text-shadow: 0 0 10px var(--neon-orange); }
+
+    /* ===== CORNER DECORATIONS ===== */
+    .section-box::before, .section-box::after {
+      content: '★';
+      position: absolute;
+      top: -14px;
+      font-size: 20px;
+      background: #000033;
+      padding: 0 5px;
+      animation: spinStar 3s linear infinite;
+    }
+
+    .section-box::before { left: 10px; }
+    .section-box::after  { right: 10px; animation-direction: reverse; }
+
+    @keyframes spinStar {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+
+    /* ===== PHONE DISPLAY ===== */
+    .phone-showcase {
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .phone-container {
+      display: inline-block;
+      position: relative;
+      animation: floatPhone 3s ease-in-out infinite;
+    }
+
+    @keyframes floatPhone {
+      0%, 100% { transform: translateY(0) rotate(-2deg); }
+      50%       { transform: translateY(-20px) rotate(2deg); }
+    }
+
+    .phone-svg {
+      width: min(220px, 50vw);
+      filter: drop-shadow(0 0 20px var(--neon-cyan)) drop-shadow(0 0 40px var(--neon-pink));
+    }
+
+    .phone-aura {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 150%;
+      height: 150%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,255,255,0.15) 0%, transparent 70%);
+      animation: pulseAura 2s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes pulseAura {
+      0%, 100% { transform: translate(-50%, -50%) scale(1);   opacity: 0.5; }
+      50%       { transform: translate(-50%, -50%) scale(1.2); opacity: 1;   }
+    }
+
+    /* ===== SPEC TABLE ===== */
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: clamp(9px, 1.5vw, 13px);
+    }
+
+    .spec-table tr:nth-child(odd)  { background: rgba(0, 255, 255, 0.05); }
+    .spec-table tr:nth-child(even) { background: rgba(255, 0, 255, 0.05); }
+
+    .spec-table td {
+      padding: 8px 12px;
+      border: 1px solid rgba(0, 255, 255, 0.3);
+      vertical-align: middle;
+    }
+
+    .spec-table td:first-child {
+      color: var(--neon-cyan);
+      font-weight: bold;
+      white-space: nowrap;
+      text-shadow: 0 0 5px var(--neon-cyan);
+      width: 35%;
+    }
+
+    .spec-table td:last-child {
+      color: #ffffff;
+    }
+
+    /* ===== FEATURE GRID ===== */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .feature-card {
+      border: 2px solid var(--neon-green);
+      padding: 15px;
+      text-align: center;
+      background: rgba(0, 255, 0, 0.05);
+      transition: transform 0.3s;
+      cursor: default;
+    }
+
+    .feature-card:hover {
+      transform: scale(1.05) rotate(1deg);
+      background: rgba(0, 255, 0, 0.1);
+      box-shadow: 0 0 20px var(--neon-green);
+    }
+
+    .feature-icon {
+      font-size: 36px;
+      display: block;
+      margin-bottom: 8px;
+      animation: iconBounce 1s ease-in-out infinite alternate;
+    }
+
+    @keyframes iconBounce {
+      from { transform: translateY(0); }
+      to   { transform: translateY(-5px); }
+    }
+
+    .feature-card:nth-child(2) .feature-icon { animation-delay: 0.15s; }
+    .feature-card:nth-child(3) .feature-icon { animation-delay: 0.30s; }
+    .feature-card:nth-child(4) .feature-icon { animation-delay: 0.45s; }
+    .feature-card:nth-child(5) .feature-icon { animation-delay: 0.60s; }
+    .feature-card:nth-child(6) .feature-icon { animation-delay: 0.75s; }
+
+    .feature-name {
+      font-size: clamp(9px, 1.3vw, 12px);
+      color: var(--neon-green);
+      font-weight: bold;
+      text-shadow: 0 0 5px var(--neon-green);
+    }
+
+    .feature-desc {
+      font-size: clamp(8px, 1vw, 10px);
+      color: #aaffaa;
+      margin-top: 5px;
+      line-height: 1.5;
+    }
+
+    /* ===== COLOR VARIANTS ===== */
+    .color-row {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .color-chip {
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .color-swatch {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      margin: 0 auto 8px;
+      border: 3px solid rgba(255,255,255,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+      animation: swatchSpin 4s linear infinite;
+    }
+
+    .color-chip:hover .color-swatch {
+      transform: scale(1.3);
+      animation-play-state: paused;
+    }
+
+    @keyframes swatchSpin {
+      0%   { box-shadow: 5px 0 15px currentColor; }
+      25%  { box-shadow: 0 5px 15px currentColor; }
+      50%  { box-shadow: -5px 0 15px currentColor; }
+      75%  { box-shadow: 0 -5px 15px currentColor; }
+      100% { box-shadow: 5px 0 15px currentColor; }
+    }
+
+    .color-label {
+      font-size: 11px;
+      color: var(--neon-yellow);
+      text-shadow: 0 0 5px var(--neon-yellow);
+    }
+
+    /* ===== PROGRESS BARS ===== */
+    .rating-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 8px 0;
+    }
+
+    .rating-label {
+      font-size: 11px;
+      color: var(--neon-orange);
+      white-space: nowrap;
+      width: 120px;
+      text-shadow: 0 0 5px var(--neon-orange);
+    }
+
+    .rating-bar-bg {
+      flex: 1;
+      height: 16px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid var(--neon-orange);
+      overflow: hidden;
+    }
+
+    .rating-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--neon-orange), var(--neon-yellow));
+      box-shadow: 0 0 8px var(--neon-orange);
+      animation: fillBar 1.5s ease-out forwards;
+      transform: scaleX(0);
+      transform-origin: left;
+    }
+
+    @keyframes fillBar {
+      to { transform: scaleX(1); }
+    }
+
+    .rating-stars {
+      font-size: 14px;
+      color: var(--neon-yellow);
+      text-shadow: 0 0 5px var(--neon-yellow);
+      white-space: nowrap;
+    }
+
+    /* ===== BANNER GIF STYLE ===== */
+    .banner-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin: 15px 0;
+    }
+
+    .banner-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff0000, #ff9900);
+      color: #fff;
+      font-family: 'Press Start 2P', monospace;
+      font-size: 8px;
+      padding: 4px 8px;
+      border: 2px solid #fff;
+      animation: badgePulse 0.8s ease-in-out infinite alternate;
+      text-shadow: 1px 1px 0 #000;
+      white-space: nowrap;
+    }
+
+    .banner-badge:nth-child(2) { animation-delay: 0.2s; background: linear-gradient(135deg, #0000ff, #9900ff); }
+    .banner-badge:nth-child(3) { animation-delay: 0.4s; background: linear-gradient(135deg, #006600, #00ff00); color: #000; }
+    .banner-badge:nth-child(4) { animation-delay: 0.6s; background: linear-gradient(135deg, #660066, #ff00ff); }
+    .banner-badge:nth-child(5) { animation-delay: 0.8s; background: linear-gradient(135deg, #666600, #ffff00); color: #000; }
+
+    @keyframes badgePulse {
+      from { transform: scale(1);    opacity: 1;   }
+      to   { transform: scale(1.08); opacity: 0.85; }
+    }
+
+    /* ===== DIVIDER ===== */
+    .neon-divider {
+      text-align: center;
+      color: var(--neon-pink);
+      font-size: 18px;
+      letter-spacing: 4px;
+      margin: 5px 0;
+      animation: dividerFlash 1.5s step-end infinite;
+      text-shadow: 0 0 10px var(--neon-pink);
+    }
+
+    @keyframes dividerFlash {
+      0%, 90%, 100% { opacity: 1; }
+      45%            { opacity: 0.3; }
+    }
+
+    /* ===== SCROLLING TEXT ===== */
+    .text-body {
+      font-size: clamp(11px, 1.5vw, 14px);
+      line-height: 1.9;
+      color: #dddddd;
+    }
+
+    .highlight {
+      color: var(--neon-yellow);
+      text-shadow: 0 0 8px var(--neon-yellow);
+      font-weight: bold;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 20px;
+      border-top: 4px solid var(--neon-pink);
+      background: #000;
+      font-size: 10px;
+      color: #888;
+    }
+
+    footer .footer-rainbow {
+      font-family: 'Press Start 2P', monospace;
+      font-size: 9px;
+      animation: rainbowText 1s linear infinite;
+    }
+
+    /* ===== UNDER CONSTRUCTION ===== */
+    .under-construction {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: 'Press Start 2P', monospace;
+      font-size: clamp(7px, 1.2vw, 11px);
+      color: #ffcc00;
+      background: repeating-linear-gradient(
+        45deg,
+        #000 0px, #000 10px,
+        #ffcc00 10px, #ffcc00 20px
+      );
+      padding: 8px;
+      margin: 20px 0;
+      text-shadow: 1px 1px 0 #000;
+    }
+
+    .construction-icon {
+      animation: constructionBlink 0.4s step-end infinite;
+      font-size: 20px;
+    }
+
+    @keyframes constructionBlink {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0; }
+    }
+
+    /* ===== SPARKLE CURSOR TRAIL ===== */
+    .sparkle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      font-size: 20px;
+      animation: sparkleFade 0.8s forwards;
+    }
+
+    @keyframes sparkleFade {
+      0%   { opacity: 1; transform: scale(1) translateY(0); }
+      100% { opacity: 0; transform: scale(0) translateY(-30px); }
+    }
+
+    /* ===== TOOLTIP ===== */
+    .tooltip-trigger {
+      text-decoration: underline dotted var(--neon-cyan);
+      cursor: help;
+      color: var(--neon-cyan);
+    }
+
+    /* ===== RETRO BUTTON ===== */
+    .retro-btn {
+      display: inline-block;
+      background: linear-gradient(180deg, #666 0%, #333 50%, #222 51%, #444 100%);
+      color: #fff;
+      border: 3px outset #888;
+      font-family: 'Press Start 2P', monospace;
+      font-size: 9px;
+      padding: 8px 16px;
+      cursor: pointer;
+      text-decoration: none;
+      margin: 5px;
+      transition: border-style 0.05s;
+      text-shadow: 1px 1px 0 #000;
+      box-shadow: 2px 2px 0 #000;
+    }
+
+    .retro-btn:active {
+      border-style: inset;
+      transform: translate(2px, 2px);
+      box-shadow: none;
+    }
+
+    .retro-btn:hover {
+      background: linear-gradient(180deg, #888 0%, #555 50%, #444 51%, #666 100%);
+    }
+
+    /* ===== ANIMATED BG GRADIENT ===== */
+    .animated-bg-strip {
+      height: 6px;
+      background: linear-gradient(90deg,
+        #ff0000, #ff7700, #ffff00, #00ff00,
+        #00ffff, #0077ff, #ff00ff, #ff0000);
+      background-size: 200% 100%;
+      animation: bgScroll 2s linear infinite;
+    }
+
+    @keyframes bgScroll {
+      from { background-position: 0% 0%; }
+      to   { background-position: 200% 0%; }
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 480px) {
+      .feature-grid { grid-template-columns: repeat(2, 1fr); }
+      .rating-label { width: 90px; font-size: 9px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ★ STARFIELD CANVAS ★ -->
+<canvas id="starfield"></canvas>
+
+<!-- ★ RAINBOW STRIP ★ -->
+<div class="animated-bg-strip"></div>
+
+<!-- ★ HEADER ★ -->
+<header>
+  <div class="rainbow-title">
+    ★☆★ iPhone 5s ★☆★<br>
+    超絶スゴイ紹介ページ
+  </div>
+  <div class="subtitle">▼▼▼ いまスグチェック！！ ▼▼▼</div>
+  <div class="visitor-counter">
+    VISITOR: <span id="counter">000000</span>
+  </div>
+  <br>
+  <div class="banner-row">
+    <span class="banner-badge">NEW!</span>
+    <span class="banner-badge">64bit CPU</span>
+    <span class="banner-badge">指紋認証</span>
+    <span class="banner-badge">超カッコイイ</span>
+    <span class="banner-badge">マジヤバイ</span>
+  </div>
+</header>
+
+<!-- ★ MARQUEE ★ -->
+<div class="marquee-wrapper">
+  <div class="marquee-inner">
+    ☆ iPhone 5s 最新情報！！ ★ Touch ID 指紋認証搭載！！ ☆ 世界初 64bit モバイルCPU！！ ★ 8メガピクセルカメラ搭載！！ ☆ スローモーション動画対応！！ ★ M7モーションコプロセッサ！！ ☆ iOS7 プリインストール！！ ★ こんなの買わなきゃ嘘でしょ！！ ☆ iPhone 5s 最新情報！！ ★
+  </div>
+</div>
+
+<div class="animated-bg-strip"></div>
+
+<!-- ★ MAIN ★ -->
+<main>
+
+  <!-- UNDER CONSTRUCTION -->
+  <div class="under-construction">
+    <span class="construction-icon">🚧</span>
+    このページは現在もUPDATE中です！！
+    <span class="construction-icon">🚧</span>
+  </div>
+
+  <!-- PHONE SHOWCASE -->
+  <div class="section-box cyan">
+    <div class="section-title">📱 iPhone 5s — 外観</div>
+    <div class="phone-showcase">
+      <div class="phone-container">
+        <div class="phone-aura"></div>
+        <!-- SVG iPhone 5s (simplified) -->
+        <svg class="phone-svg" viewBox="0 0 220 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Body -->
+          <rect x="10" y="10" width="200" height="420" rx="30" ry="30" fill="#1a1a1a" stroke="#888" stroke-width="2"/>
+          <!-- Chamfer highlight -->
+          <rect x="12" y="12" width="196" height="416" rx="28" ry="28" fill="none" stroke="#555" stroke-width="1"/>
+          <!-- Screen bezel -->
+          <rect x="18" y="60" width="184" height="320" rx="4" fill="#0a0a0a"/>
+          <!-- Screen -->
+          <rect x="22" y="64" width="176" height="312" rx="2" fill="#001122"/>
+          <!-- Screen content (iOS 7 style) -->
+          <rect x="22" y="64" width="176" height="22" rx="0" fill="#002244"/>
+          <!-- Status bar icons -->
+          <text x="30" y="79" fill="#ffffff" font-size="9" font-family="monospace">9:41</text>
+          <text x="172" y="79" fill="#ffffff" font-size="8" font-family="monospace">📶</text>
+          <!-- Wallpaper gradient -->
+          <defs>
+            <linearGradient id="wallpaper" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#001033"/>
+              <stop offset="50%" stop-color="#220044"/>
+              <stop offset="100%" stop-color="#001122"/>
+            </linearGradient>
+            <linearGradient id="homeGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#888888"/>
+              <stop offset="100%" stop-color="#555555"/>
+            </linearGradient>
+          </defs>
+          <rect x="22" y="86" width="176" height="290" fill="url(#wallpaper)"/>
+          <!-- App icons (tiny) -->
+          <rect x="35"  y="100" width="28" height="28" rx="6" fill="#007aff" opacity="0.9"/>
+          <rect x="73"  y="100" width="28" height="28" rx="6" fill="#34aadc" opacity="0.9"/>
+          <rect x="111" y="100" width="28" height="28" rx="6" fill="#ff3b30" opacity="0.9"/>
+          <rect x="149" y="100" width="28" height="28" rx="6" fill="#ff9500" opacity="0.9"/>
+          <rect x="35"  y="140" width="28" height="28" rx="6" fill="#4cd964" opacity="0.9"/>
+          <rect x="73"  y="140" width="28" height="28" rx="6" fill="#ff2d55" opacity="0.9"/>
+          <rect x="111" y="140" width="28" height="28" rx="6" fill="#5856d6" opacity="0.9"/>
+          <rect x="149" y="140" width="28" height="28" rx="6" fill="#ffcc00" opacity="0.9"/>
+          <!-- Lock screen time text -->
+          <text x="110" y="230" fill="rgba(255,255,255,0.15)" font-size="36" font-family="sans-serif" text-anchor="middle" font-weight="100">9:41</text>
+          <!-- Home button ring -->
+          <circle cx="110" cy="405" r="18" fill="#1a1a1a" stroke="url(#homeGrad)" stroke-width="2"/>
+          <circle cx="110" cy="405" r="14" fill="none" stroke="#666" stroke-width="1"/>
+          <!-- Touch ID fingerprint icon -->
+          <circle cx="110" cy="405" r="8" fill="none" stroke="#aaa" stroke-width="1"/>
+          <path d="M106 405 Q110 399 114 405" stroke="#aaa" stroke-width="0.8" fill="none"/>
+          <path d="M106 405 Q110 411 114 405" stroke="#aaa" stroke-width="0.8" fill="none"/>
+          <!-- Front camera -->
+          <circle cx="110" cy="42" r="4" fill="#111" stroke="#444" stroke-width="1"/>
+          <circle cx="110" cy="42" r="2" fill="#0a0a0a" stroke="#333" stroke-width="0.5"/>
+          <!-- Earpiece -->
+          <rect x="80" y="30" width="60" height="8" rx="4" fill="#0d0d0d" stroke="#333" stroke-width="1"/>
+          <!-- Side buttons (left) -->
+          <rect x="5" y="100" width="5" height="25" rx="2" fill="#444"/>
+          <rect x="5" y="135" width="5" height="40" rx="2" fill="#444"/>
+          <rect x="5" y="185" width="5" height="40" rx="2" fill="#444"/>
+          <!-- Side button (right) -->
+          <rect x="210" y="110" width="5" height="50" rx="2" fill="#444"/>
+          <!-- Lightning port -->
+          <rect x="90" y="428" width="40" height="8" rx="4" fill="#0a0a0a" stroke="#333" stroke-width="1"/>
+        </svg>
+      </div>
+    </div>
+    <div class="neon-divider">～★～★～★～★～★～</div>
+    <div class="color-row">
+      <div class="color-chip">
+        <div class="color-swatch" style="background: linear-gradient(135deg, #C0C0C0, #A0A0A0); color: silver;"></div>
+        <div class="color-label">シルバー</div>
+      </div>
+      <div class="color-chip">
+        <div class="color-swatch" style="background: linear-gradient(135deg, #8B7355, #6B5335); color: #8B7355;"></div>
+        <div class="color-label">ゴールド</div>
+      </div>
+      <div class="color-chip">
+        <div class="color-swatch" style="background: linear-gradient(135deg, #555, #333); color: #555;"></div>
+        <div class="color-label">スペースグレイ</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SPECS TABLE -->
+  <div class="section-box pink">
+    <div class="section-title">⚡ スペック一覧</div>
+    <table class="spec-table">
+      <tr><td>CPU</td><td><span class="highlight">Apple A7</span> — 世界初！64bitモバイルチップ！🔥</td></tr>
+      <tr><td>コプロセッサ</td><td>Apple M7 モーションコプロセッサ（歩数計最強！）</td></tr>
+      <tr><td>ディスプレイ</td><td>4インチ Retina IPS液晶 (1136×640 / 326ppi)</td></tr>
+      <tr><td>メインカメラ</td><td><span class="highlight">8MP</span> f/2.2 / OIS / 120fps スロー動画対応</td></tr>
+      <tr><td>フロントカメラ</td><td>1.2MP FaceTime HD</td></tr>
+      <tr><td>RAM</td><td>1GB LPDDR3</td></tr>
+      <tr><td>ストレージ</td><td>16GB / 32GB / 64GB</td></tr>
+      <tr><td>OS</td><td>iOS 7（最大 iOS 12.4.9 まで対応！）</td></tr>
+      <tr><td>生体認証</td><td><span class="highlight">Touch ID</span> 指紋認証センサー（ホームボタン内蔵）</td></tr>
+      <tr><td>バッテリー</td><td>1570mAh Li-Polymer / 通話約10時間</td></tr>
+      <tr><td>サイズ</td><td>123.8 × 58.6 × 7.6 mm / 112g（軽い！）</td></tr>
+      <tr><td>カラー</td><td>シルバー / ゴールド / スペースグレイ（3色）</td></tr>
+      <tr><td>発売日</td><td><span class="highlight">2013年9月20日</span></td></tr>
+      <tr><td>価格（当時）</td><td>71,800円〜（SIMフリー版）</td></tr>
+    </table>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="section-box green">
+    <div class="section-title">🌟 主要機能</div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <span class="feature-icon">🔏</span>
+        <div class="feature-name">Touch ID</div>
+        <div class="feature-desc">ホームボタンで指紋認証！パスワード不要の未来！</div>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">💻</span>
+        <div class="feature-name">64bit A7</div>
+        <div class="feature-desc">スマホ初の64bit CPU。当時PCすら32bitが多かった！</div>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🎬</span>
+        <div class="feature-name">スロー動画</div>
+        <div class="feature-desc">720p/120fpsスローモーション。ヌルヌル撮影！</div>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🏃</span>
+        <div class="feature-name">M7コプロセッサ</div>
+        <div class="feature-desc">歩数・加速度を省電力で記録。ヘルスケア革命！</div>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">📷</span>
+        <div class="feature-name">バーストモード</div>
+        <div class="feature-desc">シャッター長押しで連写！ベストショット自動選択！</div>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🎨</span>
+        <div class="feature-name">iOS 7</div>
+        <div class="feature-desc">フラットデザイン採用。当時は賛否両論あったけどね！</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RATINGS -->
+  <div class="section-box orange">
+    <div class="section-title">⭐ 老人会による評価</div>
+    <div class="rating-row">
+      <div class="rating-label">デザイン</div>
+      <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:95%; animation-delay:0.1s"></div></div>
+      <div class="rating-stars">★★★★★</div>
+    </div>
+    <div class="rating-row">
+      <div class="rating-label">スペック(当時)</div>
+      <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:98%; animation-delay:0.3s"></div></div>
+      <div class="rating-stars">★★★★★</div>
+    </div>
+    <div class="rating-row">
+      <div class="rating-label">Touch ID革命</div>
+      <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:100%; animation-delay:0.5s"></div></div>
+      <div class="rating-stars">★★★★★</div>
+    </div>
+    <div class="rating-row">
+      <div class="rating-label">持ちやすさ</div>
+      <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:90%; animation-delay:0.7s"></div></div>
+      <div class="rating-stars">★★★★☆</div>
+    </div>
+    <div class="rating-row">
+      <div class="rating-label">バッテリー</div>
+      <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:65%; animation-delay:0.9s"></div></div>
+      <div class="rating-stars">★★★☆☆</div>
+    </div>
+    <div class="rating-row">
+      <div class="rating-label">歴史的価値</div>
+      <div class="rating-bar-bg"><div class="rating-bar-fill" style="width:100%; animation-delay:1.1s"></div></div>
+      <div class="rating-stars">★★★★★</div>
+    </div>
+  </div>
+
+  <!-- OLD INTERNET MESSAGE -->
+  <div class="section-box yellow">
+    <div class="section-title">📝 管理人より一言</div>
+    <div class="text-body">
+      <p>みなさんこんにちは！！管理人の <span class="highlight">kamibukuro18</span> です！！</p>
+      <br>
+      <p>
+        iPhone 5s は <span class="highlight">2013年9月</span> に登場した伝説のスマートフォンです！！<br>
+        当時は「え、スマホに指紋認証？！」「64bitって何？！」とみんな大騒ぎでしたよね！！！
+      </p>
+      <br>
+      <p>
+        特に <span class="highlight">Touch ID</span> の衝撃は忘れられません。。。<br>
+        ホームボタンに指を乗せるだけでロック解除できる未来感！<br>
+        最初はみんな「本当に使えるの？」って半信半疑だったのに<br>
+        使ってみたら「もう戻れない！」ってなりましたよねw
+      </p>
+      <br>
+      <p>
+        そして <span class="highlight">Apple A7チップ</span> の「世界初64bit」という衝撃！<br>
+        当時の競合他社が「64bitなんて意味ない」と言ったら<br>
+        翌年には全社64bitに乗り換えてたのは笑いどころです（笑）
+      </p>
+      <br>
+      <p>
+        薄くて軽くて手にフィットするあのサイズ感。。。<br>
+        もう今みたいな<span class="highlight">デカいスマホ</span>では味わえない名機です！！<br>
+        これを懐かしむのが現代の<span class="highlight">老人会</span>の嗜みというものですよ！！
+      </p>
+      <br>
+      <p style="color: var(--neon-pink); text-shadow: 0 0 8px var(--neon-pink);">
+        ★ 更新日: 2013年9月20日（発売日！！） ★<br>
+        ★ リンク・ご意見はこちらの掲示板へ！！ ★
+      </p>
+    </div>
+    <br>
+    <div style="text-align:center">
+      <a class="retro-btn" href="#" onclick="return false;">★ お気に入り登録 ★</a>
+      <a class="retro-btn" href="#" onclick="return false;">🔗 リンク集</a>
+      <a class="retro-btn" href="#" onclick="return false;">📧 メール</a>
+    </div>
+  </div>
+
+  <!-- BANNER SECTION -->
+  <div class="section-box pink" style="text-align:center">
+    <div class="section-title">🔗 相互リンク・バナー</div>
+    <div class="banner-row">
+      <div class="banner-badge">Apple Fan Site</div>
+      <div class="banner-badge">iPhone情報局</div>
+      <div class="banner-badge">ガジェット板</div>
+      <div class="banner-badge">速報まとめ</div>
+      <div class="banner-badge">PC自作Wiki</div>
+    </div>
+    <br>
+    <p style="font-size:10px; color:#aaa;">
+      ※ バナー交換募集中！！88×31px推奨！！メールにてお気軽に連絡ください！！
+    </p>
+  </div>
+
+</main>
+
+<!-- ★ FOOTER ★ -->
+<div class="animated-bg-strip"></div>
+<div class="marquee-wrapper" style="border-color: var(--neon-cyan);">
+  <div class="marquee-inner" style="animation-direction: reverse; color: var(--neon-cyan);">
+    ※ このページはIE6/Netscape4.7での閲覧を推奨します ※ 解像度は800×600以上を推奨 ※ このページの画像・文章の無断転載を禁じます ※ since 2013.09.20 ※
+  </div>
+</div>
+<footer>
+  <div class="footer-rainbow">★ iPhone 5s 超絶スゴイ紹介ページ ★</div>
+  <br>
+  <div>Copyright &copy; 2013 kamibukuro18. All Rights Reserved.</div>
+  <br>
+  <div style="font-size:9px; color:#555;">
+    Best viewed at 800×600 | IE 6.0 / Netscape 4.7 | BGM: 鳴らない（重いので外しました）
+  </div>
+</footer>
+
+<script>
+// ===== STARFIELD =====
+(function() {
+  const canvas = document.getElementById('starfield');
+  const ctx = canvas.getContext('2d');
+  let stars = [];
+
+  function resize() {
+    canvas.width  = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+
+  function initStars() {
+    stars = [];
+    for (let i = 0; i < 200; i++) {
+      stars.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 1.5 + 0.3,
+        speed: Math.random() * 0.3 + 0.1,
+        opacity: Math.random(),
+        flickerSpeed: Math.random() * 0.03 + 0.01,
+        flickerDir: 1
+      });
+    }
+  }
+
+  function drawStars() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    stars.forEach(s => {
+      s.opacity += s.flickerSpeed * s.flickerDir;
+      if (s.opacity >= 1)   { s.opacity = 1;   s.flickerDir = -1; }
+      if (s.opacity <= 0.1) { s.opacity = 0.1; s.flickerDir =  1; }
+      s.y += s.speed;
+      if (s.y > canvas.height) { s.y = 0; s.x = Math.random() * canvas.width; }
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(255,255,255,${s.opacity})`;
+      ctx.fill();
+    });
+    requestAnimationFrame(drawStars);
+  }
+
+  window.addEventListener('resize', () => { resize(); initStars(); });
+  resize();
+  initStars();
+  drawStars();
+})();
+
+// ===== VISITOR COUNTER =====
+(function() {
+  const base = 2813902;
+  const extra = Math.floor(Math.random() * 999);
+  const count = base + extra;
+  const el = document.getElementById('counter');
+  let current = 0;
+  const step = Math.ceil(count / 80);
+  const timer = setInterval(() => {
+    current = Math.min(current + step, count);
+    el.textContent = String(current).padStart(7, '0');
+    if (current >= count) clearInterval(timer);
+  }, 20);
+})();
+
+// ===== SPARKLE CURSOR =====
+(function() {
+  const sparkles = ['✦', '✧', '★', '☆', '✨', '💫', '⭐'];
+  let lastTime = 0;
+  document.addEventListener('mousemove', e => {
+    const now = Date.now();
+    if (now - lastTime < 80) return;
+    lastTime = now;
+    const span = document.createElement('span');
+    span.classList.add('sparkle');
+    span.textContent = sparkles[Math.floor(Math.random() * sparkles.length)];
+    span.style.left = (e.clientX + (Math.random() * 20 - 10)) + 'px';
+    span.style.top  = (e.clientY + (Math.random() * 20 - 10)) + 'px';
+    span.style.color = `hsl(${Math.random() * 360}, 100%, 70%)`;
+    document.body.appendChild(span);
+    setTimeout(() => span.remove(), 800);
+  });
+})();
+
+// ===== RATING BARS INTERSECTION OBSERVER =====
+(function() {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.rating-bar-fill').forEach(bar => {
+          bar.style.animation = 'none';
+          bar.offsetHeight; // reflow
+          bar.style.animation = '';
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+
+  document.querySelectorAll('.section-box.orange').forEach(el => observer.observe(el));
+})();
+</script>
+
+</body>
+</html>
